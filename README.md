@@ -134,14 +134,6 @@ El programa inicia con algunos libros y usuarios precargados para pruebas:
 
 ---
 
-## 👨‍💻 Autor
-**Nombre:** Sebastian Hoyos  
-**Curso:** Programación Orientada a Objetos  
-**Proyecto:** Parcial Final – Sistema de Gestión de Biblioteca  
-**Fecha de entrega:** 9 de noviembre de 2025
-
----
-
 ## 🏁 Conclusión
 Este proyecto demuestra el uso de la **Programación Orientada a Objetos** en un contexto práctico, integrando:
 - Validaciones reales,
